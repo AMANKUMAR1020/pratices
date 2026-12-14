@@ -1,0 +1,225 @@
+<!-- <!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    
+    <title>DOM learning</title>
+    <style>
+        .bg-black{
+            background-color: #212121;
+            color: #fff;
+        }
+    </style>
+</head>
+<body class="bg-black">
+    <div >
+        <h1  id="title" class="heading">DOM learning on Chai aur code <span style="display: none;">test text</span></h1>
+        <h2>Lorem ipsum dolor sit.</h2>
+        <h2>Lorem ipsum dolor sit.</h2>
+        <h2>Lorem ipsum dolor sit.</h2>
+        <p>Lorem ipsum dolor sit amet.</p>
+        <input type="password" name="" id="">
+
+        <ul>
+            <li class="list-item">one</li>
+            <li class="list-item">two</li>
+            <li class="list-item">three</li>
+            <li class="list-item">four</li>
+        </ul>
+    </div>
+</body>
+</html> -->
+
+
+
+
+
+
+
+
+
+<!-- <!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>DOM learning</title>
+    <style>
+        .bg-black {
+            background-color: #3e3d3d;
+            color: #baafaf;
+            display: flex;
+            align-items: center;
+        }
+        #title {
+            display: block;
+            min-width: fit-content;
+        }
+        .pwd {
+            display: flex;
+            align-items: center;
+            border: 2px double #baafaf;
+            border-radius: 7px;
+        }
+        .list-item {
+            margin: 3px;
+            display: inline-block; /* Changed from inline-table to inline-block */
+        }
+    </style>
+</head>
+<body class="bg-black">
+    <div>
+        <h1 id="title" class="heading">DOM learning on Chai aur code <span style="display: none;">test text</span></h1>
+        <h2>Lorem ipsum dolor sit.</h2>
+        <h2>Lorem ipsum dolor sit.</h2>
+        <h2>Lorem ipsum dolor sit.</h2>
+        <p>Lorem ipsum dolor sit amet.</p>
+        <input type="password" name="pwd" class="pwd"> /* Changed className to class*/
+        <ul>
+            <li class="list-item">one</li>
+            <li class="list-item">two</li>
+            <li class="list-item">three</li>
+            <li class="list-item">four</li>
+        </ul>
+    </div>
+</body>
+</html> -->
+
+
+
+
+
+
+
+
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>DOM learning</title>
+    <style>
+        .bg-black {
+            background-color: #3e3d3d;
+            color: #baafaf;
+            display: flex;
+            align-items: center;
+        }
+        #title {
+            display: block;
+            min-width: fit-content;
+        }
+        .pwd {
+            display: flex;
+            align-items: center;
+            border: 2px double #baafaf;
+            border-radius: 7px;
+        }
+        .list-item {
+            margin: 3px;
+            display: inline-block; /* Changed from inline-table to inline-block */
+        }
+    </style>
+</head>
+<body class="bg-black">
+    <div>
+        <h1 id="title" class="heading">DOM learning on Chai aur code <span style="display: none;">test text</span></h1>
+        <h2>Lorem ipsum dolor sit.</h2>
+        <h2>Lorem ipsum dolor sit.</h2>
+        <h2>Lorem ipsum dolor sit.</h2>
+        <p>Lorem ipsum dolor sit amet.</p>
+
+        <p>4H + O<sub>2</sub> = 2H<sub>2</sub>O</p>
+        <p>2<sup>3</sup> = 8</p>
+        <input type="password" name="pwd" class="pwd"> <!--- Changed className to class -->
+        <ul>
+            <li class="list-item">one</li>
+            <li class="list-item">two</li>
+            <li class="list-item">three</li>
+            <li class="list-item">four</li>
+        </ul>
+
+        <ol>
+            <li class="ordered-list-item">one</li>
+            <li class="ordered-list-item">two</li>
+            <li class="ordered-list-item">three</li>
+            <li class="ordered-list-item">four</li>
+        </ol>
+    </div>
+
+
+    <table style="border-collapse: collapse; ">
+        <tr>
+            <th>id</th>
+            <th>name</th>
+            <th>marks</th>
+        </tr>
+
+        <tr>
+            <td>1</td>
+            <td>rahul</td>
+            <td>89</td>
+        </tr>
+
+        <tr>
+            <td>2</td>
+            <td>radha</td>
+            <td>98</td>
+        </tr>
+    </table>
+
+    <form action="/post.php">
+        
+        <label for="name">name</label>
+        <input type="text" name="name" value="enter your name"/>
+        <input type="submit" value="submit"/>
+    </form>
+
+    <video>
+        <source src="#">
+    </video>
+
+    <audio controls>
+        <source src="#">
+    </audio>
+
+
+    <div class="tagname">
+        
+        <label for="a">
+            <input type="radio" name="text" value="a" id="a"/>a
+        </label>
+
+        <label for="b">
+            <input type="radio" name="text" value="b" id="b"/>b
+        </label>
+        
+        <label for="c">
+            <input type="radio" name="text" value="c" id="c"/>c
+        </label>
+        
+        <label for="d">
+            <input type="radio" name="text" value="d" id="d"/>d
+        </label>
+
+        <button id="submit">submit</button>
+        <p id="show-result"></p>
+    </div>
+</body>
+
+
+<script>
+    const btn = document.getElementById('submit');
+    const result = document.getElementById('show-result');
+
+    const radios = document.getElementsByName('text');
+
+    btn.addEventListener('click', () => {
+        radios.forEach((radio) => {
+            if (radio.checked) {
+                result.innerText = `You selected ${radio.value}`;
+            }
+        });
+    });
+    
+</script>
+</html>

@@ -1,0 +1,147 @@
+<!-- <!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body style="background-color: rgb(74, 72, 72); color:rgb(185, 189, 192); display:flex;">
+    <form id="form">
+        <label for="pwd">Password</label>
+        <input type="password" name="pwd" placeholder="pwd" value=""/>
+    </form>
+    <button id="click1">hide</button>
+    <button id="click2">show</button>
+
+    <script>
+        const input = document.querySelector('input');
+        const btn1 = document.querySelector('#click1');
+        const btn2 = document.querySelector('#click2');
+        const pwd = input.value;
+
+        btn1.addEventListener('click', () => {
+            input.type = 'password';
+        });
+        btn2.addEventListener('click', () => {
+            input.type = 'text';
+        });
+    </script>
+</body>
+</html> -->
+
+
+
+
+
+
+
+
+
+
+
+<!-- <!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body style="background-color: rgb(74, 72, 72); color:rgb(185, 189, 192); display:flex;">
+
+
+    <div id="id">
+        <label for="write">write</label>
+        <input type="text" name="write" value=""/>
+        <p></p>
+        <article>Lorem ipsum dolor sit, amet consectetur adipisicing elit. Temporibus autem praesentium doloremque, amet explicabo aut incidunt deleniti dolor! Veritatis, quod.</article>
+    </div>
+    
+    <script>
+        const div = document.querySelector('#id');
+        const p = document.querySelector('p');
+        const input = document.querySelector('input');
+        const article = document.querySelector('article');
+    
+        input.addEventListener('input', () => {
+            p.textContent = input.value.length;
+        });
+    </script>
+    
+</body>
+</html> -->
+
+
+
+
+
+
+
+
+
+
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body style="background-color: rgb(74, 72, 72); color:rgb(185, 189, 192); display:flex;">
+
+    <form>
+        <label for="name">Name</label>
+        <input type="text" name="name" id="name" value=""/>
+        <p id="namemissing" style="display: none;">name is missing</p>
+
+        <label for="pwd">pwd</label>
+        <input type="text" name="pwd" id="pwd" value=""/>
+        <p id="pwdmissing" style="display: none;" >pwd is missing</p>
+
+        <button id="submit">Submit</button>
+    </form>
+
+    <div id="output">
+
+    </div>
+    
+    <script>
+        const nameInput = document.getElementById('name');
+        const pwdInput = document.getElementById('pwd');
+        const submitBtn = document.getElementById('submit');
+        const nameMissingMsg = document.getElementById('namemissing');
+        const pwdMissingMsg = document.getElementById('pwdmissing');
+        const outputDiv = document.getElementById('output');
+    
+        submitBtn.addEventListener('click', (e) => {
+            e.preventDefault();
+    
+            if (nameInput.value && pwdInput.value) {
+                const nameParagraph = document.createElement('p');
+                nameParagraph.textContent = `Name: ${nameInput.value}`;
+    
+                const pwdParagraph = document.createElement('p');
+                pwdParagraph.textContent = `Password: ${pwdInput.value}`;
+    
+                outputDiv.appendChild(nameParagraph);
+                outputDiv.appendChild(pwdParagraph);
+            }
+    
+            if (!nameInput.value) {
+                nameMissingMsg.style.display = 'block';
+                nameMissingMsg.style.color = 'red';
+            } else {
+                nameMissingMsg.style.display = 'none';
+            }
+    
+            if (!pwdInput.value) {
+                pwdMissingMsg.style.display = 'block';
+                pwdMissingMsg.style.color = 'red';
+            } else {
+                pwdMissingMsg.style.display = 'none';
+            }
+        });
+    </script>
+    
+</body>
+</html>

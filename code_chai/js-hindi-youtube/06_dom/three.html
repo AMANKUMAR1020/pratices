@@ -1,0 +1,101 @@
+<!-- <!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Chai aur code </title>
+</head>
+<body style="background-color: #212121; color: #fff;">
+    
+</body>
+<script>
+    const div = document.createElement('div')
+    console.log(div);
+    div.className = "main"
+    div.id = Math.round(Math.random() * 10 + 1)
+    div.setAttribute("title", "generated title")
+    div.style.backgroundColor = "green"
+    div.style.padding = "12px"
+    // div.innerText = "Chai aur code"
+    const addText = document.createTextNode("Chai aur code")
+    div.appendChild(addText)
+
+    document.body.appendChild(div)
+</script>
+</html> -->
+
+
+
+
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Chai aur code </title>
+</head>
+<body style="background-color: #212121; color: #fff;">
+    
+    <div class="choose">
+        <input type="radio" value="a" class="text"/>a
+        <input type="radio" value="b" class="text"/>b
+        <input type="radio" value="c" class="text"/>c
+        <input type="radio" value="d" class="text"/>d
+    </div>
+
+    <ol class="list">
+
+    </ol>
+</body>
+<script>
+    
+    const div1 = document.querySelector('.choose');
+    const select1 = document.querySelectorAll('input');
+    const ol = document.querySelector('.list');
+
+    select1.forEach((radio) => {
+        radio.addEventListener('click', () => {
+            if (radio.checked) {
+                const li = document.createElement('li');
+                li.className = 'li';
+                const id2 = Math.round(Math.random() * 10 + 1);
+                li.setAttribute('id', id2);
+                li.innerText = radio.value;
+                
+                ol.appendChild(li);
+                console.log(ol);
+            }
+        });
+    });
+    
+    const div = document.createElement('div');
+    div.className = 'd';
+    const id = Math.round(Math.random() * 10 + 1);
+    div.setAttribute('id', id);
+    div.innerText = document.getElementsByTagName('title')[0].innerText; // Access the first title element in the collection
+    document.body.appendChild(div);
+
+    const body = document.querySelector('title')
+    
+    const p = document.createElement('p');
+    p.className = 'para';
+    const id1 = Math.round(Math.random() * 10 + 1);
+    p.setAttribute('id', id1);
+    //p.innerText ='mana kumar';
+    p.textContent ='mana kumar';
+
+    document.body.appendChild(p)
+
+    console.log(p);
+
+    ol.children.forEach((li)=>{
+        if(li.checked){
+            ol.removeChild(li.id);
+        }
+    })
+
+</script>
+</html>

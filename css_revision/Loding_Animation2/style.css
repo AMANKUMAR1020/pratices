@@ -1,0 +1,62 @@
+:root {
+    --point-color1: #787776;
+    --point-color2: #adaba9;
+}
+
+html, body {
+    padding: 0;
+    margin: 0;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+}
+
+.container {
+    padding: 2rem;
+    margin: 2rem;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh; /* Changed to 100vh for full height */
+    width: 50vh;
+    border-radius: 9px;
+}
+
+.point1 { background-color: red; }
+.point2 { background-color: blue; }
+.point3 { background-color: green; }
+
+.point1,
+.point2,
+.point3 {
+    padding: 5px;
+    margin: 15px;
+    width: 35px;
+    height: 35px;
+    display: flex;
+    border-radius: 5px;
+    flex-direction: column;
+    animation: my-animation 4s infinite 1s; /* Set duration to 2s */
+}
+
+@keyframes my-animation {
+    0% {
+        transform: rotate(0);
+    }
+    100% {
+        transform: rotate(360deg); 
+    }
+}
+/* @keyframes blink{
+    0%{
+        width: 25px;
+        height: 25px;
+        background-color: var(--point-color1);
+    }
+    100%{
+        width: 28px;
+        height: 28px;
+        background-color: var(--point-color2);
+    }
+} */

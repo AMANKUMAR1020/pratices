@@ -1,0 +1,909 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="./style.css">
+</head>
+    <style>
+
+    </style>
+<body>
+    
+    <div class="flex-card">
+        <div style="padding:15px; margin:10px;">FREQUENTLY ASK <span style="color: blueviolet;">QUESTIONS</span></div>
+        
+        <div class="text">
+            <h5 class="head" >01 How do coding charinges programmger
+                <button class="plus1" id="plus">+</button>
+                <button class="minus1" id="minus">-</button>
+            </h5>
+            <p class="para">Lorem ipsum dolor sit amet consectetur adipisicing elit. Nobis, dignissimos repellat enim voluptatem numquam earum nisi magnam, rerum est, perferendis molestias. Nihil, amet recusandae libero accusamus ipsam reprehenderit soluta voluptas.</p>
+        </div>
+
+        <div class="text">
+            <h5 class="head">01 How do coding charinges programmger
+                <button class="plus2" id="plus">+</button>
+                <button class="minus2" id="minus">-</button>
+            </h5>
+            <p class="para">Lorem ipsum dolor sit amet consectetur adipisicing elit. Nobis, dignissimos repellat enim voluptatem numquam earum nisi magnam, rerum est, perferendis molestias. Nihil, amet recusandae libero accusamus ipsam reprehenderit soluta voluptas.</p>
+        </div>
+        
+        <div class="text">
+            <h5 class="head">01 How do coding charinges programmger
+                <button class="plus3" id="plus">+</button>
+                <button class="minus3" id="minus">-</button>
+            </h5>
+            <p class="para">Lorem ipsum dolor sit amet consectetur adipisicing elit. Nobis, dignissimos repellat enim voluptatem numquam earum nisi magnam, rerum est, perferendis molestias. Nihil, amet recusandae libero accusamus ipsam reprehenderit soluta voluptas.</p>
+        </div>
+
+    </div>
+
+    <script>
+        const parent = document.querySelector('flex-card');
+
+        for(let i=1; i<parent.children.lenght; i++){
+            const plus = document.querySelector('plus'+`${i}`);
+            const minus = document.querySelector('minus'+`${i}`);
+
+            plus.addEventListener('click',()=>{
+                
+            })
+        }
+        
+    </script>
+</body>
+</html>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<!-- <!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="./style.css">
+</head>
+    <style>
+        body{
+            margin-top: 8rem;
+            display: flex;
+            align-items: center;
+            flex-direction: column;
+          }
+          .flex-card{
+            padding: 5px;
+            width:80%;
+            height: auto;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            border-radius: 12px;
+            background-color: rgb(16, 16, 28);
+            color: antiquewhite;
+          }
+          .time{
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+          }
+          
+          p{
+            margin:5px 5px 0px 5px;
+          }
+    </style>
+<body>
+    
+    <div class="flex-card">
+        <div class="time">
+            <h1 class="hrs">1</h1>
+            <p>Hours</p>
+        </div>
+        
+        <div class="time">
+            <h1 class="min">59</h1>
+            <p>Minutes</p>
+        </div>
+
+        <div class="time">
+            <h1 class="sec">59</h1>
+            <p>Seconds</p>
+        </div>
+    </div>
+
+    <script>
+        const hrs = document.querySelector('.hrs')
+        const min = document.querySelector('.min')
+        const sec = document.querySelector('.sec')
+
+        setInterval(()=>{
+            const h = new Date();
+            hrs.textContent = h.getHours();
+            min.textContent = h.getMinutes();
+            sec.textContent = h.getSeconds();
+        },1000);
+    </script>
+</body>
+</html> -->
+
+
+
+
+
+
+
+
+
+
+
+
+<!-- <!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="./style.css">
+</head>
+<style>
+    body{
+        margin-top: 8rem;
+        display: flex;
+        align-items: center;
+        flex-direction: column;
+    }
+    .flex-card{
+        padding: 5px;
+        margin: 5px;
+        width:fit-content;
+        height: auto;
+        display: flex;
+        border-radius: 12px;
+        background-color: rgb(53, 53, 178);
+    }
+    
+    button{
+    
+      transition: transform 750ms;
+      will-change: transform;
+      background: slateblue;
+    
+      padding: 5px;
+      margin: 8px;
+      width: 75px;
+      height: 40px;
+      border: none;
+      border-radius: 12px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: large;
+      background-color: rgb(127, 127, 234);
+      color: antiquewhite;
+      transition: transform 250ms cubic-bezier(0.1, 0.2, 0.3, 0.4);;
+    }
+    
+    button:hover,
+    button:focus {
+      transform: translateY(10px);
+    }
+</style>
+<body>
+    
+    <div class="flex-card">
+        <button id="btn1">X</button>        
+        <button id="btn2">V</button>        
+    </div>
+
+    <script>
+        const btn1 = document.querySelector('#btn1');
+        const btn2 = document.querySelector('#btn2');
+        btn1.addEventListener('click', () => {
+            btn1.style.display = 'none';
+            btn2.style.display = 'flex';
+        });
+        btn2.addEventListener('click', () => {
+            btn2.style.display = 'none';
+            btn1.style.display = 'flex';
+        });
+    </script>
+</body>
+</html> -->
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<!-- <!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="./style.css">
+</head>
+
+<style>
+    body{
+        margin-top: 8rem;
+        display: flex;
+        align-items: center;
+        flex-direction: column;
+    }
+    
+    .cover{
+        padding-bottom: 43px;
+        margin-bottom: 40px;
+        height: 70px;
+        width: 90%;
+        display: flex;
+        justify-content: center;
+        /* align-items: center; */
+        background-color: rgb(170, 170, 202); 
+        color: antiquewhite;
+    }
+    
+    .flex-card{
+        padding: 5px;
+        margin: 5px;
+        width: 80%;
+        height: auto;
+        display: flex;
+    
+        border-radius: 12px;
+        background-color: rgb(53, 53, 178);
+        color: antiquewhite;
+        flex-direction: column;
+    }
+    
+    .text{
+        width: 100%;
+        margin: 5px;
+        font-size: larger;
+        font-weight: bolder;
+        display: flex;
+        justify-content: space-between;
+    }
+    
+    button{
+        padding: 5px;
+        margin: 5px;
+        width: 75px;
+        height: 40px;
+        text-align: center;
+        border-radius: 12px;
+        background-color: rgb(127, 127, 234);
+        color: antiquewhite;
+        border: none;
+        font-size: large;
+    }
+    
+    .val{
+        align-content: center;
+    }
+    
+      input[type="range"] {
+        -webkit-appearance: none;
+        margin-right: 15px;
+        width: 200px;
+        height: 7px;
+        background: rgba(255, 255, 255, 0.6);
+        border-radius: 5px;
+        background-image: linear-gradient(#ff4500, #ff4500);
+        background-size: 70% 100%;
+        background-repeat: no-repeat;
+      }
+      
+      input[type="range"]::-webkit-slider-thumb {
+        -webkit-appearance: none;
+        height: 20px;
+        width: 20px;
+        border-radius: 50%;
+        background: #ff4500;
+        cursor: ew-resize;
+        box-shadow: 0 0 2px 0 #555;
+        transition: background .3s ease-in-out;
+      }
+      
+      input[type=range]::-webkit-slider-runnable-track  {
+        -webkit-appearance: none;
+        box-shadow: none;
+        border: none;
+        background: transparent;
+      }
+</style>
+<body>
+    
+    <div class="flex-card">
+        <div class="cover">
+        </div>
+
+        <div class="text">
+            <p style="color:rgb(160, 160, 237)">Price</p>
+            <p>Low prices</p>
+        </div>
+        <div class="val">9</div>
+        <div>
+            <input type="range" max="100" min="0"/>
+        </div>
+        <div class="text">
+            <p style="color:rgb(136, 136, 214)">$ USD</p>
+            <button>Apply</button>
+        </div>
+        
+    </div>
+</body>
+
+<script src="./index.js">
+    const input = document.querySelector('input');
+    const text = document.querySelector('.val');
+
+    input.addEventListener('change',()=>{
+        text.textContent = input.value;
+    })
+</script>
+
+</html> -->
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<!-- <!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="./style.css">
+</head>
+<style>
+    body{
+        margin-top: 8rem;
+        display: flex;
+        align-items: center;
+        flex-direction: column;
+    }
+    
+    .flex-card{
+        padding: 5px;
+        margin: 5px;
+        border-radius: 12px;
+        display: flex;
+        font-size: larger;
+        align-items: center;
+        flex-direction: column;
+        background-color: rgb(69, 69, 247); 
+        color: antiquewhite;
+    }
+    
+    .card{
+        padding: 5px;
+        margin: 5px;
+        border-radius: 12px;
+        display: flex;
+        font-size: larger;
+        align-items: center;
+        flex-direction: column;
+        border-radius: 12px;
+        border: 2px solid rgb(187, 187, 237);
+        color: antiquewhite;
+    }
+    
+    img{
+        padding: 5px;
+        margin: 5px;
+        height: 7rem;
+        width: 7rem;
+        object-fit: cover;
+        border-radius: 50%
+    }
+    article,img,p,h1{
+        text-align: center;
+    }
+    
+    .star{
+        display: flex;
+    }
+</style>
+<body>
+
+    <div class="flex-card">
+        <h3>TESTIMONIALS</h3>
+        <h1>What our clients says about you all</h1>
+
+        <div class="card">
+            <img src="https://th.bing.com/th/id/OIP.uzn5ksJY3x7FOEp0ORFV2gHaE8?rs=1&pid=ImgDetMain"/>
+            <p>Jamse Pattinson</p>
+            <article class="star"> 
+                <div>*</div>
+                <div>*</div>
+                <div>*</div>
+                <div>*</div>
+                <div>X</div>
+            </article>
+            <p>Lorem ipsum dolor sit amet 
+                consectetur adipisicing elit. 
+                Fuga nobis illo dolores sed, 
+                impedit officia possimus voluptates
+                quidem magni!
+            </p>
+        </div>
+    </div>
+</body>
+</html> -->
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<!-- <!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="./style.css">
+</head>
+<style>
+    body{
+        display: flex;
+        align-items: center;
+        flex-direction: column;
+    }
+    
+    .flex-card{
+        padding: 5px;
+        margin: 5px;
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        border-radius: 12px;
+        background-color: rgb(69, 69, 247);
+    }
+    
+    .img{
+        padding: 5px;
+        margin: 5px;
+        height: 200px;
+        width: 250px;
+        object-fit:fill;
+        border-radius: 12px;
+        background-color: rgb(95, 95, 240);
+    }
+    .text{
+        height: auto;
+        width: 250px;
+    }
+    .name{
+        padding: 5px;
+        margin: 5px;
+        font-size: larger;
+        font-weight: 500;
+        color: aliceblue;
+    }
+    .gray{
+        display: flex;
+        flex-direction: row;
+        justify-content: space-between;
+    }
+    .price{
+        padding: 5px;
+        margin: 5px;
+        font-size:x-large;
+        font-weight: 700;
+        color: blue;
+    }
+    .logo{
+        padding: 5px;
+        margin: 5px;
+        font-size:x-large;
+        font-weight: 700;
+        color: rgb(237, 228, 228);
+    }
+</style>
+<body>
+    <div class="flex-card">
+        <div class="img">
+            <img src="https://www.codehelp.in/_next/image?url=https%3A%2F%2Fdevchallenge-s3-codehelp.s3.ap-south-1.amazonaws.com%2F1712478711776-255582630-Product%20Card%20-%20UI.png&w=1080&q=100" height="200px" width="250px" style="object-fit: fill;"/>
+        </div>
+        <div class="text">
+            <h3 class="name">running shoew</h3>
+            <div class="gray">
+                <p class="price">$123</p>
+                <p class="logo">(&)</p>
+            </div>
+        </div>
+    </div>
+</body>
+</html> -->
+
+
+
+
+
+
+
+
+
+
+
+
+
+<!-- <!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="./style.css">
+</head>
+<style>
+    body{
+        display: flex;
+        align-items: center;
+        flex-direction: column;
+    }
+    
+    .flex-card{
+        padding: 5px;
+        margin: 5px;
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        border-radius: 12px;
+        background-color: rgb(69, 69, 247);
+    }
+    
+    .img{
+        padding: 5px;
+        margin: 5px;
+        height: 200px;
+        width: 250px;
+        border-radius: 12px;
+        background-color: rgb(95, 95, 240);
+    }
+    .text{
+        height: auto;
+        width: 250px;
+    }
+    .name{
+        padding: 5px;
+        margin: 5px;
+        font-size: larger;
+        font-weight: 500;
+        color: aliceblue;
+    }
+    .gray{
+        display: flex;
+        flex-direction: row;
+        justify-content: space-between;
+    }
+    .price{
+        padding: 5px;
+        margin: 5px;
+        font-size:x-large;
+        font-weight: 700;
+        color: blue;
+    }
+    .logo{
+        padding: 5px;
+        margin: 5px;
+        font-size:x-large;
+        font-weight: 700;
+        color: rgb(237, 228, 228);
+    }
+</style>
+<body>
+    <div class="flex-card">
+        <div class="img">
+            <img src="#"/>
+        </div>
+        <div class="text">
+            <h3 class="name">running shoew</h3>
+            <div class="gray">
+                <p class="price">$123</p>
+                <p class="logo">(&)</p>
+            </div>
+        </div>
+    </div>
+</body>
+</html> -->
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<!-- <!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="./style.css">
+</head>
+<style>
+    body{
+        display: flex;
+        align-items: center;
+        flex-direction: column;
+    }
+    
+    .flex-card{
+        padding: 5px;
+        margin: 5px;
+        display: grid;
+        background-color: rgb(145, 193, 177);
+    }
+    
+    .img{
+        padding: 5px;
+        margin: 5px;
+        height: 200px;
+        width: 150px;
+        border-radius: 12px;
+    
+        grid-column-start: 1;
+        grid-column-end: 3;
+        grid-row-start: 1;
+        grid-row-end: 3;
+        background-color: rgb(95, 95, 240);
+    }
+    .name{
+        padding: 5px;
+        margin: 5px;
+        font-size: larger;
+        font-weight: 500;
+        color: aliceblue;
+        grid-row-start: 3;
+    }
+    .third{
+        grid-column-start: 1;
+        grid-column-end: 2;
+    }
+    .price{
+        padding: 5px;
+        margin: 5px;
+        font-size:x-large;
+        display: inline;
+        font-weight: 700;
+        color: blue;
+    }
+    .logo{
+        padding: 5px;
+        margin: 5px;
+        font-size:x-large;
+        font-weight: 700;
+        color: rgb(237, 228, 228);
+    }
+</style>
+<body>
+    <div class="flex-card">
+        <div class="img">
+            <img src="#"/>
+        </div>
+        <div class="name">
+            Nike - Running Neon
+        </div>
+        <div class="third">
+           <p class="price">$165.00</p> 
+            <p class="logo">buy</p>
+        </div>
+
+    </div>
+</body>
+</html>
+ -->
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<!-- <!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="./style.css">
+</head>
+<style>
+
+    body{
+        display: flex;
+        align-items: center;
+        flex-direction: column;
+    }
+    
+    .card{
+        font-size: 1.2rem;
+        font-weight: bold;
+        color: rgb(235, 244, 244);
+        padding: 0.25rem;
+        margin: 0.25rem;
+        height: 2.5rem;
+        width: 11.7rem;
+        border-radius: 5px;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+    }
+</style>
+<body>
+    <div class="flex-card">
+        <div class="card" style="background-color: gray;"> lnadkanksjxakj </div>
+        <div class="card" style="background-color: gold;"> 2amscashc a </div>
+        <div class="card" style="background-color: rgb(205, 200, 200);"> asjkbdakjsbcjash3 </div>
+        <div class="card" style="background-color: blue;"> aisdhquwedqa </div>
+    </div>
+</body>
+</html>
+
+ -->
+
+
+
+
+
+
+
+
+
+
+
+
+
+<!-- <!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="./style.css">
+</head>
+<style>
+    body{
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        height: 100%;
+        width: 100%;
+    }
+    
+    .flex-card{
+        padding: 5px;
+        margin: 5px;
+        display: flex;
+        border-radius: 5px;
+        background-color: rgb(240, 226, 208);
+        height: auto;
+        width: 80%;
+    }
+    
+    .text{
+        padding: 0.5rem;
+        margin: 5px;
+        height: 30%;
+        width: 50%;
+        border-radius: 5px;
+        display: flex;
+        text-align: center;
+        flex-direction: column;
+    }
+    
+    .img{
+        padding:0.5rem;
+        margin: 5px;
+        width: 50%;
+        border-radius: 5px;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        background-color: rgb(235, 197, 147);
+    }
+    
+    img{
+        padding: 0.5rem;
+        margin: 5px;
+        height: 65%;
+        width: 65%;
+        border-radius: 5px;
+        background-color: rgb(238, 183, 222);
+    }
+</style>
+<body>
+    <div class="flex-card">
+        <div class="text">
+            <h2>Design and implement a QR code card component using</h2>
+            <p>Design and implement a QR code card component using </p>
+        </div>
+        <div class="img">
+            <img src="#"/>
+        </div>
+
+    </div>
+</body>
+</html> -->

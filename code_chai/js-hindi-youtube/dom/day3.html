@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <link rel="stylesheet" href="style.css">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    
+</head>
+<body class="body">
+    <div class="language">
+        <li>Javascript</li>
+    </div>
+</body>
+<script>
+
+    function addLang(lang){
+        const li = document.createElement('li');
+        li.textContent = lang;
+        //const li_parent = li.parentElement();
+        //li_parent.appendChild(li);
+        document.querySelector('.language').appendChild(li);
+    }
+    addLang("c++")
+
+    function addLangOpti(lang){
+        const li = document.createElement('li');
+        li.appendChild(document.createTextNode(lang))
+        document.querySelector('.language').appendChild(li)
+    }
+    addLangOpti("c")
+
+
+</script>
+</html>
